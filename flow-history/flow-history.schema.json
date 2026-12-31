@@ -1,0 +1,484 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://troutops.com/app-feed/flow-history-schema/1.1.0",
+  "title": "Trout OPS app flow history (one river)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "feedType",
+    "riverId",
+    "generatedAt",
+    "timezone",
+    "unit",
+    "provisionalNote",
+    "series",
+    "gaps"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^1\\.\\d+\\.\\d+$"
+    },
+    "feedType": {
+      "const": "troutops.app.flow-history"
+    },
+    "riverId": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+    },
+    "timezone": {
+      "const": "America/Los_Angeles"
+    },
+    "unit": {
+      "const": "cfs"
+    },
+    "provisionalNote": {
+      "type": "string"
+    },
+    "series": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "gaugeRef",
+          "agency",
+          "siteId",
+          "name",
+          "role",
+          "kind",
+          "parameter",
+          "unit",
+          "hourly7d",
+          "daily30d",
+          "daily1y",
+          "steps",
+          "gaps",
+          "source"
+        ],
+        "properties": {
+          "gaugeRef": {
+            "type": "string"
+          },
+          "agency": {
+            "type": "string",
+            "description": "USGS, CDEC, USACE, or another public agency"
+          },
+          "siteId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "primary",
+              "secondary",
+              "reference"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "measured",
+              "scheduled_release"
+            ]
+          },
+          "parameter": {
+            "const": "flow"
+          },
+          "unit": {
+            "const": "cfs"
+          },
+          "hourly7d": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "resolution",
+                  "method",
+                  "from",
+                  "to",
+                  "count",
+                  "points"
+                ],
+                "properties": {
+                  "resolution": {
+                    "const": "hour"
+                  },
+                  "method": {
+                    "enum": [
+                      "hourly_mean_of_15min",
+                      "hourly_reported"
+                    ]
+                  },
+                  "from": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "enum": [
+                            0,
+                            1
+                          ]
+                        }
+                      ],
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "daily30d": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "method",
+                  "from",
+                  "to",
+                  "count",
+                  "points"
+                ],
+                "properties": {
+                  "method": {
+                    "enum": [
+                      "daily_mean_reported",
+                      "daily_mean_computed"
+                    ]
+                  },
+                  "from": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "enum": [
+                            0,
+                            1
+                          ]
+                        }
+                      ],
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "daily1y": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "method",
+                  "from",
+                  "to",
+                  "count",
+                  "points"
+                ],
+                "properties": {
+                  "method": {
+                    "enum": [
+                      "daily_mean_reported",
+                      "daily_mean_computed"
+                    ]
+                  },
+                  "from": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "to": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "count": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "points": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "enum": [
+                            0,
+                            1
+                          ]
+                        }
+                      ],
+                      "minItems": 3,
+                      "maxItems": 3
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "steps": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "windowStart",
+                  "windowEnd",
+                  "valueAtStart",
+                  "changes",
+                  "source"
+                ],
+                "properties": {
+                  "windowStart": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                  },
+                  "windowEnd": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                  },
+                  "valueAtStart": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "changes": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "string",
+                          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?[+-]\\d{2}:\\d{2}$"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "minItems": 2,
+                      "maxItems": 2
+                    }
+                  },
+                  "source": {
+                    "type": "string"
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "gaps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "pageUrl",
+              "dataApi",
+              "dataApiUrl"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "pageUrl": {
+                "type": "string",
+                "description": "public agency station page"
+              },
+              "dataApi": {
+                "type": "string"
+              },
+              "dataApiUrl": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "normalBands": {
+      "description": "1.7.0. USGS daily statistics (parameter 00060) normal band per calendar day for this river's USGS gauge; null when none.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gaugeRef",
+            "siteId",
+            "unit",
+            "beginYear",
+            "endYear",
+            "sourceName",
+            "sourceUrl",
+            "retrievedAt",
+            "daily"
+          ],
+          "properties": {
+            "gaugeRef": {
+              "type": "string"
+            },
+            "siteId": {
+              "type": "string"
+            },
+            "unit": {
+              "const": "cfs"
+            },
+            "beginYear": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "endYear": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "sourceName": {
+              "type": "string"
+            },
+            "sourceUrl": {
+              "type": "string"
+            },
+            "retrievedAt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "daily": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "mmdd",
+                  "p25",
+                  "p50",
+                  "p75",
+                  "years"
+                ],
+                "properties": {
+                  "mmdd": {
+                    "type": "string"
+                  },
+                  "p25": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "p50": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "p75": {
+                    "type": [
+                      "number",
+                      "null"
+                    ]
+                  },
+                  "years": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5056 @@
+{
+ "schemaVersion": "1.1.0",
+ "generatedAt": "2026-12-31T08:07:13-08:00",
+ "rivers": {
+  "alamedacreek": {
+   "url": "flow-history/alamedacreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11180700",
+    "USGS 11179100"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11180700",
+     "agency": "USGS",
+     "siteId": "11180700",
+     "name": "ALAMEDA C FLOOD CHANNEL A UNION CITY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11180700/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11179100",
+     "agency": "USGS",
+     "siteId": "11179100",
+     "name": "ALAMEDA C NR FREMONT CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11179100/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32019
+  },
+  "alamo": {
+   "url": "flow-history/alamo.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10254730"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10254730",
+     "agency": "USGS",
+     "siteId": "10254730",
+     "name": "ALAMO R NR NILAND CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10254730/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16556
+  },
+  "amargosa": {
+   "url": "flow-history/amargosa.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10251300",
+    "USGS 10251330"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10251300",
+     "agency": "USGS",
+     "siteId": "10251300",
+     "name": "AMARGOSA RV AT TECOPA, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10251300/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10251330",
+     "agency": "USGS",
+     "siteId": "10251330",
+     "name": "AMARGOSA RV ABV CHINA RANCH WASH NR TECOPA, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10251330/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 30682
+  },
+  "amer": {
+   "url": "flow-history/amer.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11446500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11446500",
+     "agency": "USGS",
+     "siteId": "11446500",
+     "name": "AMERICAN R A FAIR OAKS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11446500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 17164
+  },
+  "antelopecreek": {
+   "url": "flow-history/antelopecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC ATC"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC ATC",
+     "agency": "CDEC",
+     "siteId": "ATC",
+     "name": "ANTELOPE CREEK NEAR RED BLUFF",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=ATC",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8856
+  },
+  "aptoscreek": {
+   "url": "flow-history/aptoscreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11159690"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11159690",
+     "agency": "USGS",
+     "siteId": "11159690",
+     "name": "APTOS C NR APTOS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11159690/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 12337
+  },
+  "arroyosecomonterey": {
+   "url": "flow-history/arroyosecomonterey.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11152000",
+    "USGS 11151870"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11152000",
+     "agency": "USGS",
+     "siteId": "11152000",
+     "name": "ARROYO SECO NR SOLEDAD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11152000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11151870",
+     "agency": "USGS",
+     "siteId": "11151870",
+     "name": "ARROYO SECO NR GREENFIELD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11151870/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 28853
+  },
+  "arroyosecopasadena": {
+   "url": "flow-history/arroyosecopasadena.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11098000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11098000",
+     "agency": "USGS",
+     "siteId": "11098000",
+     "name": "ARROYO SECO NR PASADENA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11098000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15542
+  },
+  "battlecreek": {
+   "url": "flow-history/battlecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11376550"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11376550",
+     "agency": "USGS",
+     "siteId": "11376550",
+     "name": "BATTLE C BL COLEMAN FISH HATCHERY NR COTTONWOOD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11376550/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16714
+  },
+  "bearriver": {
+   "url": "flow-history/bearriver.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11424000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11424000",
+     "agency": "USGS",
+     "siteId": "11424000",
+     "name": "BEAR R NR WHEATLAND CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11424000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16205
+  },
+  "bigchico": {
+   "url": "flow-history/bigchico.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC BIC"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC BIC",
+     "agency": "CDEC",
+     "siteId": "BIC",
+     "name": "BIG CHICO CREEK NEAR CHICO",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=BIC",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 9411
+  },
+  "bigpinecreek": {
+   "url": "flow-history/bigpinecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 20520"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 20520",
+     "agency": "LADWP",
+     "siteId": "20520",
+     "name": "Big Pine Ck. USGS Flow",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/20520.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4739
+  },
+  "bigsur": {
+   "url": "flow-history/bigsur.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11143000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11143000",
+     "agency": "USGS",
+     "siteId": "11143000",
+     "name": "BIG SUR R NR BIG SUR CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11143000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16250
+  },
+  "bishopcreek": {
+   "url": "flow-history/bishopcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 39990",
+    "LADWP 39980"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 39990",
+     "agency": "LADWP",
+     "siteId": "39990",
+     "name": "Bishop Creek Through Plant 6",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/39990.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    },
+    {
+     "gaugeRef": "LADWP 39980",
+     "agency": "LADWP",
+     "siteId": "39980",
+     "name": "Bishop Creek Around Plant 6",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/39980.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 7847
+  },
+  "burneycreek": {
+   "url": "flow-history/burneycreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC BPB"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC BPB",
+     "agency": "CDEC",
+     "siteId": "BPB",
+     "name": "BURNEY CK AT PARK AVE AT BURNEY STATION",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=BPB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7722
+  },
+  "butanocreek": {
+   "url": "flow-history/butanocreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11162540"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11162540",
+     "agency": "USGS",
+     "siteId": "11162540",
+     "name": "BUTANO C NR PESCADERO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11162540/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15989
+  },
+  "buttecreek": {
+   "url": "flow-history/buttecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11390000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11390000",
+     "agency": "USGS",
+     "siteId": "11390000",
+     "name": "BUTTE C NR CHICO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11390000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16627
+  },
+  "calaveras": {
+   "url": "flow-history/calaveras.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NHG"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NHG",
+     "agency": "CDEC",
+     "siteId": "NHG",
+     "name": "NEW HOGAN LAKE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NHG",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 9372
+  },
+  "carmel": {
+   "url": "flow-history/carmel.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11143250",
+    "USGS 11143200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11143250",
+     "agency": "USGS",
+     "siteId": "11143250",
+     "name": "CARMEL R NR CARMEL CA",
+     "kind": "measured",
+     "pageUrl": "https://www.dreamflows.com/graphs/day.219.php",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11143200",
+     "agency": "USGS",
+     "siteId": "11143200",
+     "name": "CARMEL R A ROBLES DEL RIO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11143200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32080
+  },
+  "chowchilla": {
+   "url": "flow-history/chowchilla.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC BUC"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC BUC",
+     "agency": "CDEC",
+     "siteId": "BUC",
+     "name": "BUCHANAN DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=BUC",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7810
+  },
+  "clearcreek": {
+   "url": "flow-history/clearcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11372000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11372000",
+     "agency": "USGS",
+     "siteId": "11372000",
+     "name": "CLEAR C NR IGO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11372000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16642
+  },
+  "colorado": {
+   "url": "flow-history/colorado.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 09521100",
+    "USGS 09429600"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 09521100",
+     "agency": "USGS",
+     "siteId": "09521100",
+     "name": "COLORADO R BLW YUMA MAIN CANAL WW AT YUMA, AZ",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-09521100/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 09429600",
+     "agency": "USGS",
+     "siteId": "09429600",
+     "name": "COLORADO RIVER BELOW LAGUNA DAM, AZ-CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-09429600/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 33090
+  },
+  "corralitoscreek": {
+   "url": "flow-history/corralitoscreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11159200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11159200",
+     "agency": "USGS",
+     "siteId": "11159200",
+     "name": "CORRALITOS C A FREEDOM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11159200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16114
+  },
+  "cosumnes": {
+   "url": "flow-history/cosumnes.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11335000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11335000",
+     "agency": "USGS",
+     "siteId": "11335000",
+     "name": "COSUMNES R A MICHIGAN BAR CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11335000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 17080
+  },
+  "coyotecreek": {
+   "url": "flow-history/coyotecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11172175",
+    "USGS 11170000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11172175",
+     "agency": "USGS",
+     "siteId": "11172175",
+     "name": "COYOTE C AB HWY 237 A MILPITAS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11172175/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11170000",
+     "agency": "USGS",
+     "siteId": "11170000",
+     "name": "COYOTE C NR MADRONE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11170000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31983
+  },
+  "cuyama": {
+   "url": "flow-history/cuyama.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11136800",
+    "USGS 11136710"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11136800",
+     "agency": "USGS",
+     "siteId": "11136800",
+     "name": "CUYAMA R BL BUCKHORN CYN NR SANTA MARIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11136800/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11136710",
+     "agency": "USGS",
+     "siteId": "11136710",
+     "name": "CUYAMA R NR NEW CUYAMA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11136710/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 24612
+  },
+  "deepcreek": {
+   "url": "flow-history/deepcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10260500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10260500",
+     "agency": "USGS",
+     "siteId": "10260500",
+     "name": "DEEP C NR HESPERIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10260500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16166
+  },
+  "deercreektehama": {
+   "url": "flow-history/deercreektehama.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11383500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11383500",
+     "agency": "USGS",
+     "siteId": "11383500",
+     "name": "DEER C NR VINA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11383500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16607
+  },
+  "drycreek": {
+   "url": "flow-history/drycreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC UDC"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC UDC",
+     "agency": "CDEC",
+     "siteId": "UDC",
+     "name": "UPPER DRY CREEK AT PEORIA RD",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=UDC",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7968
+  },
+  "eastcarson": {
+   "url": "flow-history/eastcarson.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10308200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10308200",
+     "agency": "USGS",
+     "siteId": "10308200",
+     "name": "E FK CARSON RV BLW MARKLEEVILLE CK NR MARKLEEVILLE",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10308200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15429
+  },
+  "eastwalker": {
+   "url": "flow-history/eastwalker.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10293000",
+    "USGS 10293500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10293000",
+     "agency": "USGS",
+     "siteId": "10293000",
+     "name": "E WALKER RV NR BRIDGEPORT, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10293000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10293500",
+     "agency": "USGS",
+     "siteId": "10293500",
+     "name": "E WALKER RV ABV STROSNIDER DITCH NR MASON, NV",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10293500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 27291
+  },
+  "eel": {
+   "url": "flow-history/eel.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11477000",
+    "USGS 11475000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11477000",
+     "agency": "USGS",
+     "siteId": "11477000",
+     "name": "EEL R A SCOTIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11477000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11475000",
+     "agency": "USGS",
+     "siteId": "11475000",
+     "name": "EEL R A FORT SEWARD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11475000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 33606
+  },
+  "efkaweah": {
+   "url": "flow-history/efkaweah.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MIK"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MIK",
+     "agency": "CDEC",
+     "siteId": "MIK",
+     "name": "EF KAWEAH RIVER NEAR MINERAL KING",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MIK",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8038
+  },
+  "efrussian": {
+   "url": "flow-history/efrussian.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11461500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11461500",
+     "agency": "USGS",
+     "siteId": "11461500",
+     "name": "EF RUSSIAN R NR CALPELLA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11461500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16328
+  },
+  "estrella": {
+   "url": "flow-history/estrella.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC EST"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC EST",
+     "agency": "CDEC",
+     "siteId": "EST",
+     "name": "ESTRELLA RIVER NEAR ESTRELLA",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=EST",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7758
+  },
+  "feather": {
+   "url": "flow-history/feather.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC GRL",
+    "CDEC THA"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC GRL",
+     "agency": "CDEC",
+     "siteId": "GRL",
+     "name": "Feather River at Gridley",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=GRL",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    },
+    {
+     "gaugeRef": "CDEC THA",
+     "agency": "CDEC",
+     "siteId": "THA",
+     "name": "Total release below Thermalito (sensor 85)",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=THA",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 16335
+  },
+  "fresno": {
+   "url": "flow-history/fresno.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC FRU"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC FRU",
+     "agency": "CDEC",
+     "siteId": "FRU",
+     "name": "FRESNO R LEWIS FORK NR OAKHURST",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=FRU",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7974
+  },
+  "guadalupe": {
+   "url": "flow-history/guadalupe.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11169025"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11169025",
+     "agency": "USGS",
+     "siteId": "11169025",
+     "name": "GUADALUPE R ABV HWY 101 A SAN JOSE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11169025/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16268
+  },
+  "gualala": {
+   "url": "flow-history/gualala.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11467510"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11467510",
+     "agency": "USGS",
+     "siteId": "11467510",
+     "name": "SF GUALALA R NR THE SEA RANCH CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11467510/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16419
+  },
+  "hatcreek": {
+   "url": "flow-history/hatcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11355500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11355500",
+     "agency": "USGS",
+     "siteId": "11355500",
+     "name": "HAT C NR HAT CREEK CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11355500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16618
+  },
+  "hotcreek": {
+   "url": "flow-history/hotcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10265150"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10265150",
+     "agency": "USGS",
+     "siteId": "10265150",
+     "name": "HOT C A FLUME NR MAMMOTH LAKES CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10265150/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16008
+  },
+  "huasna": {
+   "url": "flow-history/huasna.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11137900"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11137900",
+     "agency": "USGS",
+     "siteId": "11137900",
+     "name": "HUASNA R NR ARROYO GRANDE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11137900/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16015
+  },
+  "kaweah": {
+   "url": "flow-history/kaweah.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC TRR",
+    "USGS 11206820"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC TRR",
+     "agency": "CDEC",
+     "siteId": "TRR",
+     "name": "KAWEAH RIVER AT THREE RIVERS",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=TRR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    },
+    {
+     "gaugeRef": "USGS 11206820",
+     "agency": "USGS",
+     "siteId": "11206820",
+     "name": "MARBLE FORK KAWEAH R AB HORSE C NR LODGEPOLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11206820/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 23794
+  },
+  "kern": {
+   "url": "flow-history/kern.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC KKV"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC KKV",
+     "agency": "CDEC",
+     "siteId": "KKV",
+     "name": "KERN R AT KERNVILLE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=KKV",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 9389
+  },
+  "kings": {
+   "url": "flow-history/kings.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC PNF"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC PNF",
+     "agency": "CDEC",
+     "siteId": "PNF",
+     "name": "PINE FLAT DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=PNF",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8213
+  },
+  "klamath": {
+   "url": "flow-history/klamath.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11516530",
+    "USGS 11530500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11516530",
+     "agency": "USGS",
+     "siteId": "11516530",
+     "name": "KLAMATH R BL IRON GATE DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11516530/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11530500",
+     "agency": "USGS",
+     "siteId": "11530500",
+     "name": "KLAMATH R NR KLAMATH CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11530500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 33733
+  },
+  "lagunitas": {
+   "url": "flow-history/lagunitas.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11460600"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11460600",
+     "agency": "USGS",
+     "siteId": "11460600",
+     "name": "LAGUNITAS C NR PT REYES STATION CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11460600/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16331
+  },
+  "lakeoroville": {
+   "url": "flow-history/lakeoroville.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC ORO"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC ORO",
+     "agency": "CDEC",
+     "siteId": "ORO",
+     "name": "OROVILLE DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=ORO",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8276
+  },
+  "lakeshasta": {
+   "url": "flow-history/lakeshasta.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC SHA"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC SHA",
+     "agency": "CDEC",
+     "siteId": "SHA",
+     "name": "SHASTA DAM (USBR)",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=SHA",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8288
+  },
+  "leevining": {
+   "url": "flow-history/leevining.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 50090"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 50090",
+     "agency": "LADWP",
+     "siteId": "50090",
+     "name": "LADWP Lee Vining Creek Below Intake",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/50090.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4126
+  },
+  "little": {
+   "url": "flow-history/little.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11481200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11481200",
+     "agency": "USGS",
+     "siteId": "11481200",
+     "name": "LITTLE R NR TRINIDAD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11481200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16318
+  },
+  "littleshasta": {
+   "url": "flow-history/littleshasta.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC LSR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC LSR",
+     "agency": "CDEC",
+     "siteId": "LSR",
+     "name": "LITTLE SHASTA R NR MONTAGUE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=LSR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7987
+  },
+  "littletruckee": {
+   "url": "flow-history/littletruckee.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10344400",
+    "USGS 10344500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10344400",
+     "agency": "USGS",
+     "siteId": "10344400",
+     "name": "LITTLE TRUCKEE R AB BOCA RES NR TRUCKEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10344400/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10344500",
+     "agency": "USGS",
+     "siteId": "10344500",
+     "name": "LITTLE TRUCKEE R BL BOCA DAM NR TRUCKEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10344500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32078
+  },
+  "llagascreek": {
+   "url": "flow-history/llagascreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11153650"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11153650",
+     "agency": "USGS",
+     "siteId": "11153650",
+     "name": "LLAGAS C NR GILROY",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11153650/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16026
+  },
+  "losangeles": {
+   "url": "flow-history/losangeles.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11092450"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11092450",
+     "agency": "USGS",
+     "siteId": "11092450",
+     "name": "LOS ANGELES R A SEPULVEDA DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11092450/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16220
+  },
+  "lowersac": {
+   "url": "flow-history/lowersac.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11370500",
+    "CDEC KWK"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11370500",
+     "agency": "USGS",
+     "siteId": "11370500",
+     "name": "SACRAMENTO R A KESWICK CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11370500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "CDEC KWK",
+     "agency": "CDEC",
+     "siteId": "KWK",
+     "name": "Sacramento River at Keswick",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=KWK",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 25366
+  },
+  "lytlecreek": {
+   "url": "flow-history/lytlecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11062000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11062000",
+     "agency": "USGS",
+     "siteId": "11062000",
+     "name": "LYTLE C NR FONTANA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11062000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16122
+  },
+  "mad": {
+   "url": "flow-history/mad.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11481000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11481000",
+     "agency": "USGS",
+     "siteId": "11481000",
+     "name": "MAD R NR ARCATA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11481000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16615
+  },
+  "marbleforkkaweah": {
+   "url": "flow-history/marbleforkkaweah.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11206820"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11206820",
+     "agency": "USGS",
+     "siteId": "11206820",
+     "name": "MARBLE FORK KAWEAH R AB HORSE C NR LODGEPOLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11206820/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15950
+  },
+  "martiscreek": {
+   "url": "flow-history/martiscreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MTK"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MTK",
+     "agency": "CDEC",
+     "siteId": "MTK",
+     "name": "MARTIS CK NR TRUCKEE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MTK",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7887
+  },
+  "mattole": {
+   "url": "flow-history/mattole.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11469000",
+    "USGS 11468900"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11469000",
+     "agency": "USGS",
+     "siteId": "11469000",
+     "name": "MATTOLE R NR PETROLIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11469000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11468900",
+     "agency": "USGS",
+     "siteId": "11468900",
+     "name": "MATTOLE R NR ETTERSBURG CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11468900/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32804
+  },
+  "mccloud": {
+   "url": "flow-history/mccloud.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MCA"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MCA",
+     "agency": "CDEC",
+     "siteId": "MCA",
+     "name": "MCCLOUD R AT AH-DI-NA",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MCA",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8110
+  },
+  "mccloudupper": {
+   "url": "flow-history/mccloudupper.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MCD"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MCD",
+     "agency": "CDEC",
+     "siteId": "MCD",
+     "name": "MCCLOUD RIVER NEAR MCCLOUD",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MCD",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8775
+  },
+  "mcgee": {
+   "url": "flow-history/mcgee.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 40130"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 40130",
+     "agency": "LADWP",
+     "siteId": "40130",
+     "name": "LADWP McGee Creek Lower Station",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/40130.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4112
+  },
+  "merced": {
+   "url": "flow-history/merced.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MMF"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MMF",
+     "agency": "CDEC",
+     "siteId": "MMF",
+     "name": "MERCED RIVER BELOW MERCED FALLS",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MMF",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8773
+  },
+  "mercedyosemite": {
+   "url": "flow-history/mercedyosemite.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11266500",
+    "USGS 11264500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11266500",
+     "agency": "USGS",
+     "siteId": "11266500",
+     "name": "MERCED R A POHONO BRIDGE NR YOSEMITE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11266500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11264500",
+     "agency": "USGS",
+     "siteId": "11264500",
+     "name": "MERCED R A HAPPY ISLES BRIDGE NR YOSEMITE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11264500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31920
+  },
+  "mfamerican": {
+   "url": "flow-history/mfamerican.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC OXB"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC OXB",
+     "agency": "CDEC",
+     "siteId": "OXB",
+     "name": "MIDDLE FK AMERICAN R NR OXBOW PH",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=OXB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8232
+  },
+  "mfcosumnes": {
+   "url": "flow-history/mfcosumnes.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC CMF"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC CMF",
+     "agency": "CDEC",
+     "siteId": "CMF",
+     "name": "MIDDLE COSUMNES RIVER AT MT AUKUM ROAD",
+     "kind": "measured",
+     "pageUrl": "https://www.dreamflows.com/graphs/day.528.php",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8018
+  },
+  "mfeel": {
+   "url": "flow-history/mfeel.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11473900"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11473900",
+     "agency": "USGS",
+     "siteId": "11473900",
+     "name": "MF EEL R NR DOS RIOS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11473900/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16651
+  },
+  "mffeather": {
+   "url": "flow-history/mffeather.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC MER"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC MER",
+     "agency": "CDEC",
+     "siteId": "MER",
+     "name": "FEATHER RIVER AT MERRIMAC",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=MER",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8184
+  },
+  "mfkaweah": {
+   "url": "flow-history/mfkaweah.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC POC"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC POC",
+     "agency": "CDEC",
+     "siteId": "POC",
+     "name": "MF KAWEAH RIVER NEAR POTWISHA CAMP",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=POC",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8046
+  },
+  "mfsanjoaquin": {
+   "url": "flow-history/mfsanjoaquin.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11224000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11224000",
+     "agency": "USGS",
+     "siteId": "11224000",
+     "name": "MF SAN JOAQUIN R NR MAMMOTH LAKES CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11224000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16224
+  },
+  "mfstan": {
+   "url": "flow-history/mfstan.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC S52"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC S52",
+     "agency": "CDEC",
+     "siteId": "S52",
+     "name": "MF STANISLAUS R AT KENNEDY MEADOWS",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=S52",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7842
+  },
+  "mfyuba": {
+   "url": "flow-history/mfyuba.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC ORH"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC ORH",
+     "agency": "CDEC",
+     "siteId": "ORH",
+     "name": "MIDDLE YUBA RIVER BELOW OUR HOUSE DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=ORH",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7932
+  },
+  "middle": {
+   "url": "flow-history/middle.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11312676"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11312676",
+     "agency": "USGS",
+     "siteId": "11312676",
+     "name": "MIDDLE R AT MIDDLE RIVER CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11312676/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 7676
+  },
+  "millcreektehama": {
+   "url": "flow-history/millcreektehama.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11381500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11381500",
+     "agency": "USGS",
+     "siteId": "11381500",
+     "name": "MILL C NR LOS MOLINOS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11381500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16584
+  },
+  "mojave": {
+   "url": "flow-history/mojave.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10263000",
+    "USGS 10262700"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10263000",
+     "agency": "USGS",
+     "siteId": "10263000",
+     "name": "MOJAVE R A AFTON CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10263000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10262700",
+     "agency": "USGS",
+     "siteId": "10262700",
+     "name": "MOJAVE R A DAGGETT CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10262700/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 30608
+  },
+  "moke": {
+   "url": "flow-history/moke.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USACE CMN"
+   ],
+   "has7day": false,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": true,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USACE CMN",
+     "agency": "USACE",
+     "siteId": "CMN",
+     "name": "Camanche Dam release (scheduled release, Army Corps release report)",
+     "kind": "scheduled",
+     "pageUrl": "https://www.spk-wc.usace.army.mil/fcgi-bin/release.py?report=cmn&textonly=true",
+     "dataApi": "USACE Sacramento District Camanche release-change notice (text)",
+     "dataApiUrl": "https://www.spk-wc.usace.army.mil/fcgi-bin/release.py?report=cmn&textonly=true"
+    }
+   ],
+   "bytes": 2094
+  },
+  "monobasincreeks": {
+   "url": "flow-history/monobasincreeks.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10265100"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10265100",
+     "agency": "USGS",
+     "siteId": "10265100",
+     "name": "DEADMAN C A BIG SPRINGS NR CRESTVIEW CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10265100/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16727
+  },
+  "nacimiento": {
+   "url": "flow-history/nacimiento.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11149400",
+    "USGS 11148900"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11149400",
+     "agency": "USGS",
+     "siteId": "11149400",
+     "name": "NACIMIENTO R BL NACIMIENTO DAM NR BRADLEY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11149400/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11148900",
+     "agency": "USGS",
+     "siteId": "11148900",
+     "name": "NACIMIENTO R BL SAPAQUE C NR BRYSON CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11148900/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32064
+  },
+  "napa": {
+   "url": "flow-history/napa.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11458000",
+    "USGS 11456000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11458000",
+     "agency": "USGS",
+     "siteId": "11458000",
+     "name": "NAPA R NR NAPA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11458000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11456000",
+     "agency": "USGS",
+     "siteId": "11456000",
+     "name": "NAPA R NR ST HELENA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11456000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32160
+  },
+  "navarro": {
+   "url": "flow-history/navarro.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11468000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11468000",
+     "agency": "USGS",
+     "siteId": "11468000",
+     "name": "NAVARRO R NR NAVARRO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11468000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16074
+  },
+  "new": {
+   "url": "flow-history/new.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10255550",
+    "USGS 10254970"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10255550",
+     "agency": "USGS",
+     "siteId": "10255550",
+     "name": "NEW R NR WESTMORLAND CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10255550/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10254970",
+     "agency": "USGS",
+     "siteId": "10254970",
+     "name": "NEW R AT INTERNATIONAL BOUNDARY AT CALEXICO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10254970/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 27023
+  },
+  "nfamerican": {
+   "url": "flow-history/nfamerican.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11427000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11427000",
+     "agency": "USGS",
+     "siteId": "11427000",
+     "name": "NF AMERICAN R A NORTH FORK DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11427000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16594
+  },
+  "nfcosumnes": {
+   "url": "flow-history/nfcosumnes.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC CNF"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC CNF",
+     "agency": "CDEC",
+     "siteId": "CNF",
+     "name": "NORTH FORK COSUMNES RIVER AT SAND RIDGE ROAD",
+     "kind": "measured",
+     "pageUrl": "https://www.dreamflows.com/graphs/day.614.php",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8144
+  },
+  "nffeather": {
+   "url": "flow-history/nffeather.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC F56"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC F56",
+     "agency": "CDEC",
+     "siteId": "F56",
+     "name": "NF FEATHER R BL GRIZZLY CREEK",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=F56",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8073
+  },
+  "nfgualala": {
+   "url": "flow-history/nfgualala.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11467553"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11467553",
+     "agency": "USGS",
+     "siteId": "11467553",
+     "name": "NF GUALALA R AB SF GUALALA R NR GUALALA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11467553/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 12180
+  },
+  "nfkings": {
+   "url": "flow-history/nfkings.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11222975"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11222975",
+     "agency": "USGS",
+     "siteId": "11222975",
+     "name": "NF KINGS R A 24TH AVE BR NR LEMOORE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11222975/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15400
+  },
+  "nfkingsfresno": {
+   "url": "flow-history/nfkingsfresno.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NKD"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NKD",
+     "agency": "CDEC",
+     "siteId": "NKD",
+     "name": "NF KINGS RIVER BLW DINKEY CREEK",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NKD",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8129
+  },
+  "nfmerced": {
+   "url": "flow-history/nfmerced.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NFM"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NFM",
+     "agency": "CDEC",
+     "siteId": "NFM",
+     "name": "NORTH FORK MERCED RIVER NEAR DOGTOWN",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NFM",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7977
+  },
+  "nfmftule": {
+   "url": "flow-history/nfmftule.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC TSP"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC TSP",
+     "agency": "CDEC",
+     "siteId": "TSP",
+     "name": "NF OF MF TULE R NR SPRINGVILLE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=TSP",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7956
+  },
+  "nfmoke": {
+   "url": "flow-history/nfmoke.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC M11"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC M11",
+     "agency": "CDEC",
+     "siteId": "M11",
+     "name": "NF MOKELUMNE R BL SALT SPRINGS DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=M11",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7836
+  },
+  "nfpit": {
+   "url": "flow-history/nfpit.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NFK"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NFK",
+     "agency": "CDEC",
+     "siteId": "NFK",
+     "name": "NORTH FORK PIT RIVER AT ALTURAS",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NFK",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7728
+  },
+  "nfstan": {
+   "url": "flow-history/nfstan.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NSD"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NSD",
+     "agency": "CDEC",
+     "siteId": "NSD",
+     "name": "NORTH FORK STANISLAUS R BLW DIVERSION",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NSD",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8008
+  },
+  "nfyuba": {
+   "url": "flow-history/nfyuba.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11413000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11413000",
+     "agency": "USGS",
+     "siteId": "11413000",
+     "name": "N YUBA R BL GOODYEARS BAR CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11413000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16402
+  },
+  "northmokelumne": {
+   "url": "flow-history/northmokelumne.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC NMR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC NMR",
+     "agency": "CDEC",
+     "siteId": "NMR",
+     "name": "NORTH MOKELUMNE R AT W WALNUT GROVE RD",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=NMR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 5216
+  },
+  "noyo": {
+   "url": "flow-history/noyo.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11468500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11468500",
+     "agency": "USGS",
+     "siteId": "11468500",
+     "name": "NOYO R NR FORT BRAGG CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11468500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16328
+  },
+  "oldcontracosta": {
+   "url": "flow-history/oldcontracosta.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11313405",
+    "USGS 11313315"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11313405",
+     "agency": "USGS",
+     "siteId": "11313405",
+     "name": "OLD R A BACON ISLAND CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11313405/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11313315",
+     "agency": "USGS",
+     "siteId": "11313315",
+     "name": "OLD RIVER NEAR BYRON CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11313315/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 14993
+  },
+  "owenslower": {
+   "url": "flow-history/owenslower.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 32890",
+    "LADWP 00880"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 32890",
+     "agency": "LADWP",
+     "siteId": "32890",
+     "name": "Pleasant Valley Outflow",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/32890.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    },
+    {
+     "gaugeRef": "LADWP 00880",
+     "agency": "LADWP",
+     "siteId": "00880",
+     "name": "LADWP LORP Intake Flow",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/00880.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 8003
+  },
+  "owensupper": {
+   "url": "flow-history/owensupper.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 50520"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 50520",
+     "agency": "LADWP",
+     "siteId": "50520",
+     "name": "LADWP Owens River Below East Portal",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/50520.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4127
+  },
+  "pajaro": {
+   "url": "flow-history/pajaro.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11159500",
+    "USGS 11159000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11159500",
+     "agency": "USGS",
+     "siteId": "11159500",
+     "name": "PAJARO R A WATSONVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11159500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11159000",
+     "agency": "USGS",
+     "siteId": "11159000",
+     "name": "PAJARO R A CHITTENDEN CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11159000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32107
+  },
+  "pescadero": {
+   "url": "flow-history/pescadero.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11162500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11162500",
+     "agency": "USGS",
+     "siteId": "11162500",
+     "name": "PESCADERO C NR PESCADERO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11162500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16185
+  },
+  "petaluma": {
+   "url": "flow-history/petaluma.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC PTB"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC PTB",
+     "agency": "CDEC",
+     "siteId": "PTB",
+     "name": "PETALUMA RIVER AT D STREET BRIDGE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=PTB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7950
+  },
+  "pinolecreek": {
+   "url": "flow-history/pinolecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC PSP"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC PSP",
+     "agency": "CDEC",
+     "siteId": "PSP",
+     "name": "PINOLE CREEK AT SAN PABLO",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=PSP",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7950
+  },
+  "piru": {
+   "url": "flow-history/piru.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11109600",
+    "USGS 11109800"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11109600",
+     "agency": "USGS",
+     "siteId": "11109600",
+     "name": "PIRU CREEK ABOVE LAKE PIRU CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11109600/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11109800",
+     "agency": "USGS",
+     "siteId": "11109800",
+     "name": "PIRU CREEK BELOW SANTA FELICIA DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11109800/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32030
+  },
+  "pit": {
+   "url": "flow-history/pit.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC PR4",
+    "USGS 11355010"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC PR4",
+     "agency": "CDEC",
+     "siteId": "PR4",
+     "name": "PH-30 PIT RIVER BLW PIT NO 4 DAM",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=PR4",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    },
+    {
+     "gaugeRef": "USGS 11355010",
+     "agency": "USGS",
+     "siteId": "11355010",
+     "name": "PIT R BL PIT NO 1 PH NR FALL RIVER MILLS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11355010/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 24692
+  },
+  "prossercreek": {
+   "url": "flow-history/prossercreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10340500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10340500",
+     "agency": "USGS",
+     "siteId": "10340500",
+     "name": "PROSSER C BL PROSSER C DAM NR TRUCKEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10340500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16074
+  },
+  "putah": {
+   "url": "flow-history/putah.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11454000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11454000",
+     "agency": "USGS",
+     "siteId": "11454000",
+     "name": "PUTAH C NR WINTERS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11454000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16497
+  },
+  "redwoodcreek": {
+   "url": "flow-history/redwoodcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11482500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11482500",
+     "agency": "USGS",
+     "siteId": "11482500",
+     "name": "REDWOOD C A ORICK CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11482500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16615
+  },
+  "redwoodcreekmarin": {
+   "url": "flow-history/redwoodcreekmarin.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11460151"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11460151",
+     "agency": "USGS",
+     "siteId": "11460151",
+     "name": "REDWOOD C A HWY 1 BRIDGE A MUIR BEACH CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11460151/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16038
+  },
+  "robinsoncreek": {
+   "url": "flow-history/robinsoncreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10290500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10290500",
+     "agency": "USGS",
+     "siteId": "10290500",
+     "name": "ROBINSON CK AT TWIN LKS OUTLET NR BRIDGEPORT, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10290500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16108
+  },
+  "rockcreek": {
+   "url": "flow-history/rockcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 32270"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 32270",
+     "agency": "LADWP",
+     "siteId": "32270",
+     "name": "Rock Ck. At Owens River (PV) Flow",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/32270.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4747
+  },
+  "rushcreek": {
+   "url": "flow-history/rushcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "LADWP 50130"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "LADWP 50130",
+     "agency": "LADWP",
+     "siteId": "50130",
+     "name": "LADWP Rush Creek at Damsite",
+     "kind": "measured",
+     "pageUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/50130.htm",
+     "dataApi": "LADWP Aqueduct realtime station data (last five days)",
+     "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
+    }
+   ],
+   "bytes": 4118
+  },
+  "russian": {
+   "url": "flow-history/russian.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11467000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11467000",
+     "agency": "USGS",
+     "siteId": "11467000",
+     "name": "RUSSIAN R A HACIENDA BRIDGE NR GUERNEVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11467000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16861
+  },
+  "sagehencreek": {
+   "url": "flow-history/sagehencreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10343500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10343500",
+     "agency": "USGS",
+     "siteId": "10343500",
+     "name": "SAGEHEN C NR TRUCKEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10343500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15870
+  },
+  "salinas": {
+   "url": "flow-history/salinas.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11152500",
+    "USGS 11151700"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11152500",
+     "agency": "USGS",
+     "siteId": "11152500",
+     "name": "SALINAS R NR SPRECKELS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11152500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11151700",
+     "agency": "USGS",
+     "siteId": "11151700",
+     "name": "SALINAS R A SOLEDAD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11151700/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31774
+  },
+  "salmon": {
+   "url": "flow-history/salmon.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11522500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11522500",
+     "agency": "USGS",
+     "siteId": "11522500",
+     "name": "SALMON R A SOMES BAR CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11522500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16812
+  },
+  "sanantonio": {
+   "url": "flow-history/sanantonio.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11149900"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11149900",
+     "agency": "USGS",
+     "siteId": "11149900",
+     "name": "SAN ANTONIO R NR LOCKWOOD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11149900/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16036
+  },
+  "sanbenito": {
+   "url": "flow-history/sanbenito.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11158600",
+    "USGS 11156500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11158600",
+     "agency": "USGS",
+     "siteId": "11158600",
+     "name": "SAN BENITO R BL HOSPITAL RD BRIDGE NR HOLLISTER CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11158600/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11156500",
+     "agency": "USGS",
+     "siteId": "11156500",
+     "name": "SAN BENITO R NR WILLOW CREEK SCHOOL CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11156500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31347
+  },
+  "sandiego": {
+   "url": "flow-history/sandiego.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11023000",
+    "USGS 11022480"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11023000",
+     "agency": "USGS",
+     "siteId": "11023000",
+     "name": "SAN DIEGO R A FASHION VALLEY AT SAN DIEGO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11023000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11022480",
+     "agency": "USGS",
+     "siteId": "11022480",
+     "name": "SAN DIEGO R A MAST RD NR SANTEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11022480/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31777
+  },
+  "sanfrancisquitocreek": {
+   "url": "flow-history/sanfrancisquitocreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11164500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11164500",
+     "agency": "USGS",
+     "siteId": "11164500",
+     "name": "SAN FRANCISQUITO C A STANFORD UNIVERSITY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11164500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16220
+  },
+  "sangabriel": {
+   "url": "flow-history/sangabriel.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11087020",
+    "USGS 11085000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11087020",
+     "agency": "USGS",
+     "siteId": "11087020",
+     "name": "SAN GABRIEL R AB WHITTIER NARROWS DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11087020/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11085000",
+     "agency": "USGS",
+     "siteId": "11085000",
+     "name": "SAN GABRIEL R BL SANTA FE DAM NR BALDWIN PK CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11085000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31401
+  },
+  "sangregoriocreek": {
+   "url": "flow-history/sangregoriocreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11162570"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11162570",
+     "agency": "USGS",
+     "siteId": "11162570",
+     "name": "SAN GREGORIO C A SAN GREGORIO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11162570/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15944
+  },
+  "sanjacinto": {
+   "url": "flow-history/sanjacinto.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11070500",
+    "USGS 11070365"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11070500",
+     "agency": "USGS",
+     "siteId": "11070500",
+     "name": "SAN JACINTO R NR ELSINORE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11070500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11070365",
+     "agency": "USGS",
+     "siteId": "11070365",
+     "name": "SAN JACINTO R NR SUN CITY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11070365/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 30965
+  },
+  "sanjoaquin": {
+   "url": "flow-history/sanjoaquin.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11251000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11251000",
+     "agency": "USGS",
+     "siteId": "11251000",
+     "name": "SAN JOAQUIN R BL FRIANT CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11251000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16580
+  },
+  "sanjuancreek": {
+   "url": "flow-history/sanjuancreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11046530"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11046530",
+     "agency": "USGS",
+     "siteId": "11046530",
+     "name": "SAN JUAN C AT LA NOVIA ST BR AT SAN JUAN CAPIS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11046530/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15815
+  },
+  "sanlorenzo": {
+   "url": "flow-history/sanlorenzo.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11160500",
+    "USGS 11161000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11160500",
+     "agency": "USGS",
+     "siteId": "11160500",
+     "name": "SAN LORENZO R A BIG TREES CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11160500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11161000",
+     "agency": "USGS",
+     "siteId": "11161000",
+     "name": "SAN LORENZO R A SANTA CRUZ CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11161000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32050
+  },
+  "sanluisrey": {
+   "url": "flow-history/sanluisrey.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11042000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11042000",
+     "agency": "USGS",
+     "siteId": "11042000",
+     "name": "SAN LUIS REY R A OCEANSIDE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11042000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15994
+  },
+  "sanmateocreek": {
+   "url": "flow-history/sanmateocreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11046325"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11046325",
+     "agency": "USGS",
+     "siteId": "11046325",
+     "name": "SAN MATEO C A SAN MATEO RD NR SAN ONOFRE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11046325/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15513
+  },
+  "santaana": {
+   "url": "flow-history/santaana.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11078000",
+    "USGS 11074000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11078000",
+     "agency": "USGS",
+     "siteId": "11078000",
+     "name": "SANTA ANA R A SANTA ANA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11078000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11074000",
+     "agency": "USGS",
+     "siteId": "11074000",
+     "name": "SANTA ANA R BL PRADO DAM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11074000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31836
+  },
+  "santaclara": {
+   "url": "flow-history/santaclara.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11109000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11109000",
+     "agency": "USGS",
+     "siteId": "11109000",
+     "name": "SANTA CLARA R NR PIRU CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11109000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16392
+  },
+  "santamargarita": {
+   "url": "flow-history/santamargarita.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11046000",
+    "USGS 11044500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11046000",
+     "agency": "USGS",
+     "siteId": "11046000",
+     "name": "SANTA MARGARITA R A YSIDORA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11046000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11044500",
+     "agency": "USGS",
+     "siteId": "11044500",
+     "name": "SANTA MARGARITA R NR FALLBROOK CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11044500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 24203
+  },
+  "santamaria": {
+   "url": "flow-history/santamaria.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11140585"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11140585",
+     "agency": "USGS",
+     "siteId": "11140585",
+     "name": "SANTA MARIA R A SUEY CROSSING NR SANTA MARIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11140585/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15502
+  },
+  "santarosacreek": {
+   "url": "flow-history/santarosacreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11466320",
+    "USGS 11466200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11466320",
+     "agency": "USGS",
+     "siteId": "11466320",
+     "name": "SANTA ROSA C A WILLOWSIDE RD NR SANTA ROSA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11466320/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11466200",
+     "agency": "USGS",
+     "siteId": "11466200",
+     "name": "SANTA ROSA C A SANTA ROSA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11466200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 28902
+  },
+  "santaynez": {
+   "url": "flow-history/santaynez.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11123000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11123000",
+     "agency": "USGS",
+     "siteId": "11123000",
+     "name": "SANTA YNEZ R BL GIBRALTAR DAM NR SANTA BARBARA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11123000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15897
+  },
+  "scott": {
+   "url": "flow-history/scott.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11519500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11519500",
+     "agency": "USGS",
+     "siteId": "11519500",
+     "name": "SCOTT R NR FORT JONES CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11519500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15906
+  },
+  "sespe": {
+   "url": "flow-history/sespe.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11111500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11111500",
+     "agency": "USGS",
+     "siteId": "11111500",
+     "name": "SESPE CREEK NEAR WHEELER SPRINGS CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11111500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15893
+  },
+  "sfamerican": {
+   "url": "flow-history/sfamerican.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC CBR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC CBR",
+     "agency": "CDEC",
+     "siteId": "CBR",
+     "name": "AMERICAN RIVER AT CHILI BAR",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=CBR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8232
+  },
+  "sfeel": {
+   "url": "flow-history/sfeel.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11476500",
+    "USGS 11475800"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11476500",
+     "agency": "USGS",
+     "siteId": "11476500",
+     "name": "SF EEL R NR MIRANDA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11476500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11475800",
+     "agency": "USGS",
+     "siteId": "11475800",
+     "name": "SF EEL R A LEGGETT CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11475800/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32978
+  },
+  "sfgualala": {
+   "url": "flow-history/sfgualala.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11467510"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11467510",
+     "agency": "USGS",
+     "siteId": "11467510",
+     "name": "SF GUALALA R NR THE SEA RANCH CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11467510/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16421
+  },
+  "sfkern": {
+   "url": "flow-history/sfkern.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11189500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11189500",
+     "agency": "USGS",
+     "siteId": "11189500",
+     "name": "SF KERN R NR ONYX CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11189500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16852
+  },
+  "sfkings": {
+   "url": "flow-history/sfkings.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC KRR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC KRR",
+     "agency": "CDEC",
+     "siteId": "KRR",
+     "name": "SF KINGS R ABV ROARING R",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=KRR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 9246
+  },
+  "sfmerced": {
+   "url": "flow-history/sfmerced.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC SMW"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC SMW",
+     "agency": "CDEC",
+     "siteId": "SMW",
+     "name": "SOUTH FORK MERCED RIVER AT WAWONA",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=SMW",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7897
+  },
+  "sfpit": {
+   "url": "flow-history/sfpit.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11345500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11345500",
+     "agency": "USGS",
+     "siteId": "11345500",
+     "name": "SF PIT R NR LIKELY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11345500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16079
+  },
+  "sfrubicon": {
+   "url": "flow-history/sfrubicon.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC RBG"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC RBG",
+     "agency": "CDEC",
+     "siteId": "RBG",
+     "name": "SF RUBICON RIVER BELOW GERLE CK",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=RBG",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7732
+  },
+  "sfstan": {
+   "url": "flow-history/sfstan.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC S61"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC S61",
+     "agency": "CDEC",
+     "siteId": "S61",
+     "name": "SF STANISLAUS R AT STRAWBERRY",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=S61",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7872
+  },
+  "sftrinity": {
+   "url": "flow-history/sftrinity.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11528700"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11528700",
+     "agency": "USGS",
+     "siteId": "11528700",
+     "name": "SF TRINITY R BL HYAMPOM CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11528700/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16661
+  },
+  "sftule": {
+   "url": "flow-history/sftule.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11204100",
+    "USGS 11203580"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11204100",
+     "agency": "USGS",
+     "siteId": "11204100",
+     "name": "SF TULE R NR RESERVATION BNDRY NR PORTERVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11204100/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11203580",
+     "agency": "USGS",
+     "siteId": "11203580",
+     "name": "SF TULE R NR CHOLOLLO CAMPGROUND NR PORTERVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11203580/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31776
+  },
+  "sftuolumne": {
+   "url": "flow-history/sftuolumne.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC STO"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC STO",
+     "agency": "CDEC",
+     "siteId": "STO",
+     "name": "SF TUOLUMNE R NR OAKLAND REC CAMP",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=STO",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7851
+  },
+  "sfyuba": {
+   "url": "flow-history/sfyuba.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC JBR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC JBR",
+     "agency": "CDEC",
+     "siteId": "JBR",
+     "name": "YUBA RIVER AT JONES BAR",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=JBR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7147
+  },
+  "shasta": {
+   "url": "flow-history/shasta.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11517500",
+    "USGS 11517000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11517500",
+     "agency": "USGS",
+     "siteId": "11517500",
+     "name": "SHASTA R NR YREKA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11517500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11517000",
+     "agency": "USGS",
+     "siteId": "11517000",
+     "name": "SHASTA R NR  MONTAGUE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11517000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31817
+  },
+  "sisquoc": {
+   "url": "flow-history/sisquoc.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11140000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11140000",
+     "agency": "USGS",
+     "siteId": "11140000",
+     "name": "SISQUOC R NR GAREY",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11140000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15638
+  },
+  "smith": {
+   "url": "flow-history/smith.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11532500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11532500",
+     "agency": "USGS",
+     "siteId": "11532500",
+     "name": "SMITH R NR CRESCENT CITY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11532500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 17029
+  },
+  "sonomacreek": {
+   "url": "flow-history/sonomacreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11458500",
+    "USGS 11458433"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11458500",
+     "agency": "USGS",
+     "siteId": "11458500",
+     "name": "SONOMA C A AGUA CALIENTE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11458500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11458433",
+     "agency": "USGS",
+     "siteId": "11458433",
+     "name": "SONOMA CREEK A KENWOOD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11458433/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31936
+  },
+  "soquelcreek": {
+   "url": "flow-history/soquelcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11160000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11160000",
+     "agency": "USGS",
+     "siteId": "11160000",
+     "name": "SOQUEL C A SOQUEL CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11160000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15550
+  },
+  "southmokelumne": {
+   "url": "flow-history/southmokelumne.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC SMR"
+   ],
+   "has7day": true,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC SMR",
+     "agency": "CDEC",
+     "siteId": "SMR",
+     "name": "SOUTH MOKELUMNE R AT W WALNUT GROVE RD",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=SMR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 5019
+  },
+  "stan": {
+   "url": "flow-history/stan.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC OBB",
+    "USGS 11303000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC OBB",
+     "agency": "CDEC",
+     "siteId": "OBB",
+     "name": "Stanislaus River at Orange Blossom Bridge",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=OBB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    },
+    {
+     "gaugeRef": "USGS 11303000",
+     "agency": "USGS",
+     "siteId": "11303000",
+     "name": "STANISLAUS R A RIPON CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11303000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 25149
+  },
+  "susan": {
+   "url": "flow-history/susan.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC SSU"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC SSU",
+     "agency": "CDEC",
+     "siteId": "SSU",
+     "name": "SUSAN RIVER AT SUSANVILLE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=SSU",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7087
+  },
+  "sweetwater": {
+   "url": "flow-history/sweetwater.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11016200",
+    "USGS 11015000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11016200",
+     "agency": "USGS",
+     "siteId": "11016200",
+     "name": "SWEETWATER R A DEHESA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11016200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 11015000",
+     "agency": "USGS",
+     "siteId": "11015000",
+     "name": "SWEETWATER R NR DESCANSO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11015000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 30843
+  },
+  "trabucocreek": {
+   "url": "flow-history/trabucocreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11047300"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11047300",
+     "agency": "USGS",
+     "siteId": "11047300",
+     "name": "ARROYO TRABUCO A SAN JUAN CAPISTRANO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11047300/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16045
+  },
+  "trinity": {
+   "url": "flow-history/trinity.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11525500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11525500",
+     "agency": "USGS",
+     "siteId": "11525500",
+     "name": "TRINITY R A LEWISTON CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11525500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16596
+  },
+  "truckee": {
+   "url": "flow-history/truckee.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10346000",
+    "USGS 10338000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10346000",
+     "agency": "USGS",
+     "siteId": "10346000",
+     "name": "TRUCKEE R A FARAD CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10346000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10338000",
+     "agency": "USGS",
+     "siteId": "10338000",
+     "name": "TRUCKEE R NR TRUCKEE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10338000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 32657
+  },
+  "tuolumne": {
+   "url": "flow-history/tuolumne.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11289650"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11289650",
+     "agency": "USGS",
+     "siteId": "11289650",
+     "name": "TUOLUMNE R BL LAGRANGE DAM NR LAGRANGE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11289650/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16664
+  },
+  "tuolumneyosemite": {
+   "url": "flow-history/tuolumneyosemite.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11274790"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11274790",
+     "agency": "USGS",
+     "siteId": "11274790",
+     "name": "TUOLUMNE R A GRAND CYN OF TUOLUMNE AB HETCH HETCHY",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11274790/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16373
+  },
+  "uppersac": {
+   "url": "flow-history/uppersac.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11342000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11342000",
+     "agency": "USGS",
+     "siteId": "11342000",
+     "name": "SACRAMENTO R A DELTA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11342000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16560
+  },
+  "uppertrinity": {
+   "url": "flow-history/uppertrinity.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11523200"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11523200",
+     "agency": "USGS",
+     "siteId": "11523200",
+     "name": "TRINITY R AB COFFEE C NR TRINITY CENTER CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11523200/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15346
+  },
+  "uppertruckee": {
+   "url": "flow-history/uppertruckee.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 103366092",
+    "USGS 10336610"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 103366092",
+     "agency": "USGS",
+     "siteId": "103366092",
+     "name": "UPPER TRUCKEE RV AT HWY 50 ABV MEYERS, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-103366092/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10336610",
+     "agency": "USGS",
+     "siteId": "10336610",
+     "name": "UPPER TRUCKEE RV AT SOUTH LAKE TAHOE, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10336610/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 28478
+  },
+  "uppertuolumne": {
+   "url": "flow-history/uppertuolumne.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11276500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11276500",
+     "agency": "USGS",
+     "siteId": "11276500",
+     "name": "TUOLUMNE R NR HETCH HETCHY CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11276500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16275
+  },
+  "vanduzen": {
+   "url": "flow-history/vanduzen.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11478500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11478500",
+     "agency": "USGS",
+     "siteId": "11478500",
+     "name": "VAN DUZEN R NR BRIDGEVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11478500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16556
+  },
+  "ventura": {
+   "url": "flow-history/ventura.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11118500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11118500",
+     "agency": "USGS",
+     "siteId": "11118500",
+     "name": "VENTURA R NR VENTURA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11118500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16242
+  },
+  "walkercreek": {
+   "url": "flow-history/walkercreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11460750"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11460750",
+     "agency": "USGS",
+     "siteId": "11460750",
+     "name": "WALKER C NR MARSHALL CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11460750/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16168
+  },
+  "walnutcreek": {
+   "url": "flow-history/walnutcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC WDB"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC WDB",
+     "agency": "CDEC",
+     "siteId": "WDB",
+     "name": "WALNUT CREEK AT DIAMOND",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=WDB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 7955
+  },
+  "wbfeather": {
+   "url": "flow-history/wbfeather.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC WFR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC WFR",
+     "agency": "CDEC",
+     "siteId": "WFR",
+     "name": "WEST BRANCH FEATHER RIVER NEAR MAGALIA",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=WFR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 8247
+  },
+  "westcarson": {
+   "url": "flow-history/westcarson.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10310000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10310000",
+     "agency": "USGS",
+     "siteId": "10310000",
+     "name": "W FK CARSON RV AT WOODFORDS, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10310000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 14845
+  },
+  "westwalker": {
+   "url": "flow-history/westwalker.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10296000",
+    "USGS 10296500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10296000",
+     "agency": "USGS",
+     "siteId": "10296000",
+     "name": "W WALKER RV BLW L WALKER RV NR COLEVILLE, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10296000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10296500",
+     "agency": "USGS",
+     "siteId": "10296500",
+     "name": "W WALKER RV NR COLEVILLE, CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10296500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31476
+  },
+  "wfmojave": {
+   "url": "flow-history/wfmojave.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10260950"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10260950",
+     "agency": "USGS",
+     "siteId": "10260950",
+     "name": "WF MOJAVE R AB MOJAVE R FORKS RES NR HESPERIA CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10260950/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 16056
+  },
+  "white": {
+   "url": "flow-history/white.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 11199500"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 11199500",
+     "agency": "USGS",
+     "siteId": "11199500",
+     "name": "WHITE R NR DUCOR CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11199500/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 15806
+  },
+  "whitewater": {
+   "url": "flow-history/whitewater.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "USGS 10259540",
+    "USGS 10259300"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "USGS 10259540",
+     "agency": "USGS",
+     "siteId": "10259540",
+     "name": "WHITEWATER R NR MECCA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10259540/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    },
+    {
+     "gaugeRef": "USGS 10259300",
+     "agency": "USGS",
+     "siteId": "10259300",
+     "name": "WHITEWATER R A INDIO CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-10259300/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 31057
+  },
+  "wildcatcreek": {
+   "url": "flow-history/wildcatcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC VBR"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC VBR",
+     "agency": "CDEC",
+     "siteId": "VBR",
+     "name": "WILDCAT CREEK AT VALE",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=VBR",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    }
+   ],
+   "bytes": 6812
+  },
+  "yuba": {
+   "url": "flow-history/yuba.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [
+    "CDEC YPB",
+    "USGS 11421000"
+   ],
+   "has7day": true,
+   "has30day": true,
+   "has1year": true,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": [
+    {
+     "gaugeRef": "CDEC YPB",
+     "agency": "CDEC",
+     "siteId": "YPB",
+     "name": "Yuba River near Parks Bar",
+     "kind": "measured",
+     "pageUrl": "https://cdec.water.ca.gov/dynamicapp/staMeta?station_id=YPB",
+     "dataApi": "CDEC JSONDataServlet",
+     "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
+    },
+    {
+     "gaugeRef": "USGS 11421000",
+     "agency": "USGS",
+     "siteId": "11421000",
+     "name": "YUBA R NR MARYSVILLE CA",
+     "kind": "measured",
+     "pageUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-11421000/",
+     "dataApi": "USGS Water Data OGC API",
+     "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
+    }
+   ],
+   "bytes": 24688
+  },
+  "independencecreek": {
+   "url": "flow-history/independencecreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [],
+   "has7day": false,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": []
+  },
+  "goldentroutcreek": {
+   "url": "flow-history/goldentroutcreek.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [],
+   "has7day": false,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": []
+  },
+  "littlekern": {
+   "url": "flow-history/littlekern.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [],
+   "has7day": false,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": []
+  },
+  "elk": {
+   "url": "flow-history/elk.json",
+   "updatedAt": "2026-12-31T08:07:13-08:00",
+   "series": [],
+   "has7day": false,
+   "has30day": false,
+   "has1year": false,
+   "hasScheduledSteps": false,
+   "unit": "cfs",
+   "sources": []
+  }
+ }
+}
