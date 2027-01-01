@@ -1,10 +1,10 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-31T20:56:23-08:00",
+ "generatedAt": "2027-01-01T05:57:19-08:00",
  "rivers": {
   "alamedacreek": {
    "url": "flow-history/alamedacreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11180700",
     "USGS 11179100"
@@ -36,11 +36,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32071
+   "bytes": 32100
   },
   "alamo": {
    "url": "flow-history/alamo.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10254730"
    ],
@@ -65,7 +65,7 @@
   },
   "amargosa": {
    "url": "flow-history/amargosa.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10251300",
     "USGS 10251330"
@@ -97,11 +97,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 30680
+   "bytes": 30676
   },
   "amer": {
    "url": "flow-history/amer.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11446500"
    ],
@@ -126,7 +126,7 @@
   },
   "antelopecreek": {
    "url": "flow-history/antelopecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC ATC"
    ],
@@ -147,11 +147,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8910
+   "bytes": 8913
   },
   "aptoscreek": {
    "url": "flow-history/aptoscreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11159690"
    ],
@@ -172,11 +172,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 12349
+   "bytes": 12356
   },
   "arroyosecomonterey": {
    "url": "flow-history/arroyosecomonterey.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11152000",
     "USGS 11151870"
@@ -208,11 +208,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 28902
+   "bytes": 28942
   },
   "arroyosecopasadena": {
    "url": "flow-history/arroyosecopasadena.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11098000"
    ],
@@ -233,11 +233,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15564
+   "bytes": 15582
   },
   "battlecreek": {
    "url": "flow-history/battlecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11376550"
    ],
@@ -258,11 +258,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16719
+   "bytes": 16717
   },
   "bearriver": {
    "url": "flow-history/bearriver.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11424000"
    ],
@@ -283,11 +283,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16209
+   "bytes": 16211
   },
   "bigchico": {
    "url": "flow-history/bigchico.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC BIC"
    ],
@@ -308,11 +308,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 9474
+   "bytes": 9493
   },
   "bigpinecreek": {
    "url": "flow-history/bigpinecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 20520"
    ],
@@ -333,11 +333,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4739
+   "bytes": 5406
   },
   "bigsur": {
    "url": "flow-history/bigsur.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11143000"
    ],
@@ -358,11 +358,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16276
+   "bytes": 16294
   },
   "bishopcreek": {
    "url": "flow-history/bishopcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 39990",
     "LADWP 39980"
@@ -394,11 +394,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 7851
+   "bytes": 9184
   },
   "burneycreek": {
    "url": "flow-history/burneycreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC BPB"
    ],
@@ -419,11 +419,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7722
+   "bytes": 7700
   },
   "butanocreek": {
    "url": "flow-history/butanocreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11162540"
    ],
@@ -444,11 +444,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16010
+   "bytes": 16022
   },
   "buttecreek": {
    "url": "flow-history/buttecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11390000"
    ],
@@ -469,11 +469,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16683
+   "bytes": 16637
   },
   "calaveras": {
    "url": "flow-history/calaveras.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NHG"
    ],
@@ -494,11 +494,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 9388
+   "bytes": 9366
   },
   "carmel": {
    "url": "flow-history/carmel.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11143250",
     "USGS 11143200"
@@ -530,11 +530,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32128
+   "bytes": 32165
   },
   "chowchilla": {
    "url": "flow-history/chowchilla.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC BUC"
    ],
@@ -555,11 +555,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7810
+   "bytes": 7775
   },
   "clearcreek": {
    "url": "flow-history/clearcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11372000"
    ],
@@ -580,11 +580,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16605
+   "bytes": 16600
   },
   "colorado": {
    "url": "flow-history/colorado.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 09521100",
     "USGS 09429600"
@@ -616,11 +616,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 33087
+   "bytes": 33088
   },
   "corralitoscreek": {
    "url": "flow-history/corralitoscreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11159200"
    ],
@@ -641,11 +641,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16135
+   "bytes": 16147
   },
   "cosumnes": {
    "url": "flow-history/cosumnes.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11335000"
    ],
@@ -666,11 +666,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17100
+   "bytes": 17117
   },
   "coyotecreek": {
    "url": "flow-history/coyotecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11172175",
     "USGS 11170000"
@@ -702,11 +702,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32011
+   "bytes": 32032
   },
   "cuyama": {
    "url": "flow-history/cuyama.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11136800",
     "USGS 11136710"
@@ -738,11 +738,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 24593
+   "bytes": 24571
   },
   "deepcreek": {
    "url": "flow-history/deepcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10260500"
    ],
@@ -763,11 +763,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16151
+   "bytes": 16171
   },
   "deercreektehama": {
    "url": "flow-history/deercreektehama.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11383500"
    ],
@@ -788,11 +788,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16620
+   "bytes": 16627
   },
   "drycreek": {
    "url": "flow-history/drycreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC UDC"
    ],
@@ -813,11 +813,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8003
+   "bytes": 8004
   },
   "eastcarson": {
    "url": "flow-history/eastcarson.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10308200"
    ],
@@ -838,11 +838,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15399
+   "bytes": 15359
   },
   "eastwalker": {
    "url": "flow-history/eastwalker.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10293000",
     "USGS 10293500"
@@ -874,11 +874,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 27777
+   "bytes": 28134
   },
   "eel": {
    "url": "flow-history/eel.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11477000",
     "USGS 11475000"
@@ -910,11 +910,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 33639
+   "bytes": 33659
   },
   "efkaweah": {
    "url": "flow-history/efkaweah.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MIK"
    ],
@@ -935,11 +935,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8094
+   "bytes": 8103
   },
   "efrussian": {
    "url": "flow-history/efrussian.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11461500"
    ],
@@ -960,11 +960,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16339
+   "bytes": 16345
   },
   "estrella": {
    "url": "flow-history/estrella.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC EST"
    ],
@@ -985,11 +985,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7794
+   "bytes": 7795
   },
   "feather": {
    "url": "flow-history/feather.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC GRL",
     "CDEC THA"
@@ -1021,11 +1021,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 16374
+   "bytes": 16296
   },
   "featherlower": {
    "url": "flow-history/featherlower.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NIC"
    ],
@@ -1046,11 +1046,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8195
+   "bytes": 8196
   },
   "fresno": {
    "url": "flow-history/fresno.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC FRU"
    ],
@@ -1071,11 +1071,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7988
+   "bytes": 8064
   },
   "guadalupe": {
    "url": "flow-history/guadalupe.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11169025"
    ],
@@ -1096,11 +1096,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16293
+   "bytes": 16308
   },
   "gualala": {
    "url": "flow-history/gualala.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11467510"
    ],
@@ -1121,11 +1121,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16396
+   "bytes": 16401
   },
   "hatcreek": {
    "url": "flow-history/hatcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11355500"
    ],
@@ -1146,11 +1146,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16616
+   "bytes": 16615
   },
   "hotcreek": {
    "url": "flow-history/hotcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10265150"
    ],
@@ -1171,11 +1171,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15890
+   "bytes": 15846
   },
   "huasna": {
    "url": "flow-history/huasna.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11137900"
    ],
@@ -1196,11 +1196,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16035
+   "bytes": 16046
   },
   "kaweah": {
    "url": "flow-history/kaweah.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC TRR",
     "USGS 11206820"
@@ -1232,11 +1232,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 23818
+   "bytes": 23794
   },
   "kern": {
    "url": "flow-history/kern.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC KKV"
    ],
@@ -1257,11 +1257,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 9439
+   "bytes": 9448
   },
   "kernlower": {
    "url": "flow-history/kernlower.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC ISB"
    ],
@@ -1282,11 +1282,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8194
+   "bytes": 8156
   },
   "kings": {
    "url": "flow-history/kings.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC PNF"
    ],
@@ -1307,11 +1307,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8201
+   "bytes": 8154
   },
   "klamath": {
    "url": "flow-history/klamath.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11516530"
    ],
@@ -1332,11 +1332,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17332
+   "bytes": 17443
   },
   "klamathlower": {
    "url": "flow-history/klamathlower.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11530500"
    ],
@@ -1357,11 +1357,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17392
+   "bytes": 17396
   },
   "klamathmiddle": {
    "url": "flow-history/klamathmiddle.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11523000"
    ],
@@ -1386,7 +1386,7 @@
   },
   "lagunitas": {
    "url": "flow-history/lagunitas.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11460600"
    ],
@@ -1407,11 +1407,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16313
+   "bytes": 16322
   },
   "lakeoroville": {
    "url": "flow-history/lakeoroville.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC ORO"
    ],
@@ -1432,11 +1432,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8276
+   "bytes": 8197
   },
   "lakeshasta": {
    "url": "flow-history/lakeshasta.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC SHA"
    ],
@@ -1457,11 +1457,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8317
+   "bytes": 8316
   },
   "leevining": {
    "url": "flow-history/leevining.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 50090"
    ],
@@ -1482,11 +1482,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4126
+   "bytes": 4793
   },
   "little": {
    "url": "flow-history/little.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11481200"
    ],
@@ -1507,11 +1507,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16329
+   "bytes": 16324
   },
   "littleshasta": {
    "url": "flow-history/littleshasta.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC LSR"
    ],
@@ -1536,7 +1536,7 @@
   },
   "littletruckee": {
    "url": "flow-history/littletruckee.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10344400",
     "USGS 10344500"
@@ -1568,11 +1568,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32000
+   "bytes": 31954
   },
   "llagascreek": {
    "url": "flow-history/llagascreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11153650"
    ],
@@ -1593,11 +1593,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16046
+   "bytes": 16061
   },
   "losangeles": {
    "url": "flow-history/losangeles.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11092450"
    ],
@@ -1618,11 +1618,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16239
+   "bytes": 16250
   },
   "lowersac": {
    "url": "flow-history/lowersac.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11370500",
     "CDEC KWK"
@@ -1658,7 +1658,7 @@
   },
   "lowersacdelta": {
    "url": "flow-history/lowersacdelta.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC RVB"
    ],
@@ -1679,11 +1679,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8009
+   "bytes": 8008
   },
   "lowersacmetro": {
    "url": "flow-history/lowersacmetro.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11447650"
    ],
@@ -1704,11 +1704,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 7640
+   "bytes": 7642
   },
   "lowersacvalley": {
    "url": "flow-history/lowersacvalley.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11390500"
    ],
@@ -1729,11 +1729,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17350
+   "bytes": 17360
   },
   "lytlecreek": {
    "url": "flow-history/lytlecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11062000"
    ],
@@ -1754,11 +1754,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16097
+   "bytes": 16105
   },
   "mad": {
    "url": "flow-history/mad.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11481000"
    ],
@@ -1779,11 +1779,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16586
+   "bytes": 16626
   },
   "marbleforkkaweah": {
    "url": "flow-history/marbleforkkaweah.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11206820"
    ],
@@ -1804,11 +1804,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15962
+   "bytes": 15967
   },
   "martiscreek": {
    "url": "flow-history/martiscreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MTK"
    ],
@@ -1829,11 +1829,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7938
+   "bytes": 7948
   },
   "mattole": {
    "url": "flow-history/mattole.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11469000",
     "USGS 11468900"
@@ -1865,11 +1865,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32821
+   "bytes": 32825
   },
   "mccloud": {
    "url": "flow-history/mccloud.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MCA"
    ],
@@ -1890,11 +1890,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8147
+   "bytes": 8144
   },
   "mccloudupper": {
    "url": "flow-history/mccloudupper.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MCD"
    ],
@@ -1915,11 +1915,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8813
+   "bytes": 8812
   },
   "mcgee": {
    "url": "flow-history/mcgee.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 40130"
    ],
@@ -1940,11 +1940,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4105
+   "bytes": 4760
   },
   "merced": {
    "url": "flow-history/merced.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MMF"
    ],
@@ -1965,11 +1965,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8811
+   "bytes": 8812
   },
   "mercedyosemite": {
    "url": "flow-history/mercedyosemite.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11266500",
     "USGS 11264500"
@@ -2001,11 +2001,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31566
+   "bytes": 31697
   },
   "mfamerican": {
    "url": "flow-history/mfamerican.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC OXB"
    ],
@@ -2026,11 +2026,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8283
+   "bytes": 8292
   },
   "mfcosumnes": {
    "url": "flow-history/mfcosumnes.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC CMF"
    ],
@@ -2051,11 +2051,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8068
+   "bytes": 8077
   },
   "mfeel": {
    "url": "flow-history/mfeel.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11473900"
    ],
@@ -2076,11 +2076,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16664
+   "bytes": 16665
   },
   "mffeather": {
    "url": "flow-history/mffeather.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC MER"
    ],
@@ -2101,11 +2101,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8235
+   "bytes": 8244
   },
   "mfkaweah": {
    "url": "flow-history/mfkaweah.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC POC"
    ],
@@ -2126,11 +2126,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8095
+   "bytes": 8105
   },
   "mfsanjoaquin": {
    "url": "flow-history/mfsanjoaquin.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11224000"
    ],
@@ -2151,11 +2151,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16199
+   "bytes": 16212
   },
   "mfstan": {
    "url": "flow-history/mfstan.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC S52"
    ],
@@ -2180,7 +2180,7 @@
   },
   "mfyuba": {
    "url": "flow-history/mfyuba.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC ORH"
    ],
@@ -2201,11 +2201,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7969
+   "bytes": 7968
   },
   "middle": {
    "url": "flow-history/middle.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11312676"
    ],
@@ -2226,11 +2226,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 7673
+   "bytes": 7675
   },
   "millcreektehama": {
    "url": "flow-history/millcreektehama.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11381500"
    ],
@@ -2251,11 +2251,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16593
+   "bytes": 16596
   },
   "mojave": {
    "url": "flow-history/mojave.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10263000",
     "USGS 10262700"
@@ -2287,11 +2287,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 30608
+   "bytes": 30606
   },
   "moke": {
    "url": "flow-history/moke.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CMN"
    ],
@@ -2316,7 +2316,7 @@
   },
   "monobasincreeks": {
    "url": "flow-history/monobasincreeks.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10265100"
    ],
@@ -2337,11 +2337,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16730
+   "bytes": 16731
   },
   "nacimiento": {
    "url": "flow-history/nacimiento.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11149400",
     "USGS 11148900"
@@ -2373,11 +2373,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32087
+   "bytes": 32109
   },
   "napa": {
    "url": "flow-history/napa.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11458000",
     "USGS 11456000"
@@ -2409,11 +2409,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32134
+   "bytes": 32158
   },
   "navarro": {
    "url": "flow-history/navarro.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11468000"
    ],
@@ -2434,11 +2434,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16078
+   "bytes": 16086
   },
   "new": {
    "url": "flow-history/new.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10255550",
     "USGS 10254970"
@@ -2470,11 +2470,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 26963
+   "bytes": 26987
   },
   "nfamerican": {
    "url": "flow-history/nfamerican.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11427000"
    ],
@@ -2495,11 +2495,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16605
+   "bytes": 16614
   },
   "nfcosumnes": {
    "url": "flow-history/nfcosumnes.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC CNF"
    ],
@@ -2520,11 +2520,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8205
+   "bytes": 8227
   },
   "nffeather": {
    "url": "flow-history/nffeather.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC F56"
    ],
@@ -2545,11 +2545,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8124
+   "bytes": 8125
   },
   "nfgualala": {
    "url": "flow-history/nfgualala.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11467553"
    ],
@@ -2570,11 +2570,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 11694
+   "bytes": 11459
   },
   "nfkings": {
    "url": "flow-history/nfkings.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11222975"
    ],
@@ -2595,11 +2595,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15400
+   "bytes": 15442
   },
   "nfkingsfresno": {
    "url": "flow-history/nfkingsfresno.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NKD"
    ],
@@ -2620,11 +2620,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8194
+   "bytes": 8213
   },
   "nfmerced": {
    "url": "flow-history/nfmerced.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NFM"
    ],
@@ -2645,11 +2645,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8054
+   "bytes": 8080
   },
   "nfmftule": {
    "url": "flow-history/nfmftule.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC TSP"
    ],
@@ -2670,11 +2670,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8007
+   "bytes": 8014
   },
   "nfmoke": {
    "url": "flow-history/nfmoke.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC M11"
    ],
@@ -2695,11 +2695,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7873
+   "bytes": 7872
   },
   "nfpit": {
    "url": "flow-history/nfpit.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NFK"
    ],
@@ -2724,7 +2724,7 @@
   },
   "nfstan": {
    "url": "flow-history/nfstan.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NSD"
    ],
@@ -2745,11 +2745,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8010
+   "bytes": 8011
   },
   "nfyuba": {
    "url": "flow-history/nfyuba.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11413000"
    ],
@@ -2770,11 +2770,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16364
+   "bytes": 16563
   },
   "northmokelumne": {
    "url": "flow-history/northmokelumne.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC NMR"
    ],
@@ -2795,11 +2795,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 5294
+   "bytes": 5360
   },
   "noyo": {
    "url": "flow-history/noyo.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11468500"
    ],
@@ -2820,11 +2820,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16349
+   "bytes": 16357
   },
   "oldcontracosta": {
    "url": "flow-history/oldcontracosta.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11313405",
     "USGS 11313315"
@@ -2856,11 +2856,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 14986
+   "bytes": 14991
   },
   "owenslower": {
    "url": "flow-history/owenslower.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 32890",
     "LADWP 00880"
@@ -2892,11 +2892,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 8003
+   "bytes": 9355
   },
   "owensupper": {
    "url": "flow-history/owensupper.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 50520"
    ],
@@ -2917,11 +2917,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4127
+   "bytes": 4794
   },
   "pajaro": {
    "url": "flow-history/pajaro.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11159500",
     "USGS 11159000"
@@ -2953,11 +2953,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32151
+   "bytes": 32186
   },
   "pescadero": {
    "url": "flow-history/pescadero.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11162500"
    ],
@@ -2978,11 +2978,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16203
+   "bytes": 16211
   },
   "petaluma": {
    "url": "flow-history/petaluma.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC PTB"
    ],
@@ -3007,7 +3007,7 @@
   },
   "pinolecreek": {
    "url": "flow-history/pinolecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC PSP"
    ],
@@ -3028,11 +3028,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7999
+   "bytes": 7888
   },
   "piru": {
    "url": "flow-history/piru.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11109600",
     "USGS 11109800"
@@ -3064,11 +3064,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32010
+   "bytes": 32046
   },
   "pit": {
    "url": "flow-history/pit.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC PR4",
     "USGS 11355010"
@@ -3100,11 +3100,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 24733
+   "bytes": 24770
   },
   "prossercreek": {
    "url": "flow-history/prossercreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10340500"
    ],
@@ -3125,11 +3125,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16000
+   "bytes": 15954
   },
   "putah": {
    "url": "flow-history/putah.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11454000"
    ],
@@ -3150,11 +3150,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16489
+   "bytes": 16481
   },
   "redwoodcreek": {
    "url": "flow-history/redwoodcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11482500"
    ],
@@ -3179,7 +3179,7 @@
   },
   "redwoodcreekmarin": {
    "url": "flow-history/redwoodcreekmarin.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11460151"
    ],
@@ -3200,11 +3200,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16047
+   "bytes": 16049
   },
   "robinsoncreek": {
    "url": "flow-history/robinsoncreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10290500"
    ],
@@ -3225,11 +3225,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16071
+   "bytes": 16069
   },
   "rockcreek": {
    "url": "flow-history/rockcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 32270"
    ],
@@ -3250,11 +3250,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4750
+   "bytes": 5423
   },
   "rushcreek": {
    "url": "flow-history/rushcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "LADWP 50130"
    ],
@@ -3275,11 +3275,11 @@
      "dataApiUrl": "https://wsoweb.ladwp.com/Aqueduct/realtime/"
     }
    ],
-   "bytes": 4118
+   "bytes": 4785
   },
   "russian": {
    "url": "flow-history/russian.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11467000"
    ],
@@ -3300,11 +3300,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16885
+   "bytes": 16904
   },
   "sagehencreek": {
    "url": "flow-history/sagehencreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10343500"
    ],
@@ -3325,11 +3325,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15684
+   "bytes": 15308
   },
   "salinas": {
    "url": "flow-history/salinas.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11152500",
     "USGS 11151700"
@@ -3361,11 +3361,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31811
+   "bytes": 31871
   },
   "salmon": {
    "url": "flow-history/salmon.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11522500"
    ],
@@ -3386,11 +3386,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16823
+   "bytes": 16829
   },
   "sanantonio": {
    "url": "flow-history/sanantonio.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11149900"
    ],
@@ -3411,11 +3411,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16062
+   "bytes": 16084
   },
   "sanbenito": {
    "url": "flow-history/sanbenito.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11158600",
     "USGS 11156500"
@@ -3447,11 +3447,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31380
+   "bytes": 31403
   },
   "sandiego": {
    "url": "flow-history/sandiego.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11023000",
     "USGS 11022480"
@@ -3483,11 +3483,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31795
+   "bytes": 31801
   },
   "sanfrancisquitocreek": {
    "url": "flow-history/sanfrancisquitocreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11164500"
    ],
@@ -3508,11 +3508,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16200
+   "bytes": 16211
   },
   "sangabriel": {
    "url": "flow-history/sangabriel.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11087020",
     "USGS 11085000"
@@ -3544,11 +3544,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31425
+   "bytes": 31444
   },
   "sangregoriocreek": {
    "url": "flow-history/sangregoriocreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11162570"
    ],
@@ -3569,11 +3569,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15962
+   "bytes": 15970
   },
   "sanjacinto": {
    "url": "flow-history/sanjacinto.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11070500",
     "USGS 11070365"
@@ -3605,11 +3605,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 30981
+   "bytes": 31024
   },
   "sanjoaquin": {
    "url": "flow-history/sanjoaquin.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11251000"
    ],
@@ -3634,7 +3634,7 @@
   },
   "sanjuancreek": {
    "url": "flow-history/sanjuancreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11046530"
    ],
@@ -3655,11 +3655,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15847
+   "bytes": 15868
   },
   "sanlorenzo": {
    "url": "flow-history/sanlorenzo.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11160500",
     "USGS 11161000"
@@ -3691,11 +3691,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32087
+   "bytes": 32067
   },
   "sanluisrey": {
    "url": "flow-history/sanluisrey.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11042000"
    ],
@@ -3716,11 +3716,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15998
+   "bytes": 15997
   },
   "sanmateocreek": {
    "url": "flow-history/sanmateocreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11046325"
    ],
@@ -3741,11 +3741,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15515
+   "bytes": 15186
   },
   "santaana": {
    "url": "flow-history/santaana.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11078000",
     "USGS 11074000"
@@ -3777,11 +3777,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31834
+   "bytes": 31864
   },
   "santaclara": {
    "url": "flow-history/santaclara.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11109000"
    ],
@@ -3802,11 +3802,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16399
+   "bytes": 16403
   },
   "santamargarita": {
    "url": "flow-history/santamargarita.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11046000",
     "USGS 11044500"
@@ -3838,11 +3838,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 24199
+   "bytes": 24254
   },
   "santamaria": {
    "url": "flow-history/santamaria.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11140585"
    ],
@@ -3863,11 +3863,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15524
+   "bytes": 15552
   },
   "santarosacreek": {
    "url": "flow-history/santarosacreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11466320",
     "USGS 11466200"
@@ -3899,11 +3899,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 28937
+   "bytes": 28947
   },
   "santaynez": {
    "url": "flow-history/santaynez.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11123000"
    ],
@@ -3924,11 +3924,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15927
+   "bytes": 15948
   },
   "scott": {
    "url": "flow-history/scott.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11519500"
    ],
@@ -3949,11 +3949,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16109
+   "bytes": 16269
   },
   "sespe": {
    "url": "flow-history/sespe.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11111500"
    ],
@@ -3974,11 +3974,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15919
+   "bytes": 15940
   },
   "sfamerican": {
    "url": "flow-history/sfamerican.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC CBR"
    ],
@@ -3999,11 +3999,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8244
+   "bytes": 8294
   },
   "sfeel": {
    "url": "flow-history/sfeel.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11476500",
     "USGS 11475800"
@@ -4035,11 +4035,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 33004
+   "bytes": 33011
   },
   "sfgualala": {
    "url": "flow-history/sfgualala.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11467510"
    ],
@@ -4060,11 +4060,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16398
+   "bytes": 16403
   },
   "sfkern": {
    "url": "flow-history/sfkern.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11189500"
    ],
@@ -4085,11 +4085,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16860
+   "bytes": 16866
   },
   "sfkings": {
    "url": "flow-history/sfkings.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC KRR"
    ],
@@ -4110,11 +4110,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 9300
+   "bytes": 9310
   },
   "sfmerced": {
    "url": "flow-history/sfmerced.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC SMW"
    ],
@@ -4135,11 +4135,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7910
+   "bytes": 7923
   },
   "sfpit": {
    "url": "flow-history/sfpit.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11345500"
    ],
@@ -4160,11 +4160,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16075
+   "bytes": 16079
   },
   "sfrubicon": {
    "url": "flow-history/sfrubicon.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC RBG"
    ],
@@ -4189,7 +4189,7 @@
   },
   "sfstan": {
    "url": "flow-history/sfstan.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC S61"
    ],
@@ -4214,7 +4214,7 @@
   },
   "sftrinity": {
    "url": "flow-history/sftrinity.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11528700"
    ],
@@ -4235,11 +4235,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16669
+   "bytes": 16673
   },
   "sftule": {
    "url": "flow-history/sftule.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11204100",
     "USGS 11203580"
@@ -4271,11 +4271,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31765
+   "bytes": 31788
   },
   "sftuolumne": {
    "url": "flow-history/sftuolumne.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC STO"
    ],
@@ -4296,11 +4296,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7901
+   "bytes": 7911
   },
   "sfyuba": {
    "url": "flow-history/sfyuba.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC JBR"
    ],
@@ -4321,11 +4321,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7206
+   "bytes": 7333
   },
   "shasta": {
    "url": "flow-history/shasta.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11517500",
     "USGS 11517000"
@@ -4357,11 +4357,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31897
+   "bytes": 32357
   },
   "sisquoc": {
    "url": "flow-history/sisquoc.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11140000"
    ],
@@ -4382,11 +4382,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15636
+   "bytes": 15660
   },
   "smith": {
    "url": "flow-history/smith.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11532500"
    ],
@@ -4407,11 +4407,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17002
+   "bytes": 17044
   },
   "sonomacreek": {
    "url": "flow-history/sonomacreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11458500",
     "USGS 11458433"
@@ -4443,11 +4443,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31979
+   "bytes": 32006
   },
   "soquelcreek": {
    "url": "flow-history/soquelcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11160000"
    ],
@@ -4468,16 +4468,16 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15567
+   "bytes": 15536
   },
   "southmokelumne": {
    "url": "flow-history/southmokelumne.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC SMR"
    ],
    "has7day": true,
-   "has30day": false,
+   "has30day": true,
    "has1year": false,
    "hasScheduledSteps": false,
    "unit": "cfs",
@@ -4493,11 +4493,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 5137
+   "bytes": 5287
   },
   "stan": {
    "url": "flow-history/stan.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC OBB",
     "USGS 11303000"
@@ -4529,11 +4529,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 25207
+   "bytes": 25229
   },
   "susan": {
    "url": "flow-history/susan.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC SSU"
    ],
@@ -4554,11 +4554,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7050
+   "bytes": 7138
   },
   "sweetwater": {
    "url": "flow-history/sweetwater.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11016200",
     "USGS 11015000"
@@ -4590,11 +4590,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 30797
+   "bytes": 30792
   },
   "trabucocreek": {
    "url": "flow-history/trabucocreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11047300"
    ],
@@ -4615,11 +4615,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16068
+   "bytes": 16088
   },
   "trinity": {
    "url": "flow-history/trinity.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11525500"
    ],
@@ -4640,11 +4640,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16558
+   "bytes": 16557
   },
   "trinitywillowcreek": {
    "url": "flow-history/trinitywillowcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11530000"
    ],
@@ -4665,11 +4665,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 17066
+   "bytes": 17071
   },
   "truckee": {
    "url": "flow-history/truckee.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10346000",
     "USGS 10338000"
@@ -4701,11 +4701,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 32635
+   "bytes": 32637
   },
   "tuolumne": {
    "url": "flow-history/tuolumne.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11289650"
    ],
@@ -4726,11 +4726,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16675
+   "bytes": 16682
   },
   "tuolumneyosemite": {
    "url": "flow-history/tuolumneyosemite.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11274790"
    ],
@@ -4751,11 +4751,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16346
+   "bytes": 16349
   },
   "uppersac": {
    "url": "flow-history/uppersac.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11342000"
    ],
@@ -4776,11 +4776,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16610
+   "bytes": 16691
   },
   "uppertrinity": {
    "url": "flow-history/uppertrinity.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11523200"
    ],
@@ -4801,11 +4801,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15511
+   "bytes": 15509
   },
   "uppertruckee": {
    "url": "flow-history/uppertruckee.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 103366092",
     "USGS 10336610"
@@ -4837,11 +4837,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 27994
+   "bytes": 27878
   },
   "uppertuolumne": {
    "url": "flow-history/uppertuolumne.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11276500"
    ],
@@ -4862,11 +4862,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16287
+   "bytes": 16292
   },
   "vanduzen": {
    "url": "flow-history/vanduzen.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11478500"
    ],
@@ -4891,7 +4891,7 @@
   },
   "ventura": {
    "url": "flow-history/ventura.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11118500"
    ],
@@ -4912,11 +4912,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16266
+   "bytes": 16280
   },
   "walkercreek": {
    "url": "flow-history/walkercreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11460750"
    ],
@@ -4937,11 +4937,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16180
+   "bytes": 16191
   },
   "walnutcreek": {
    "url": "flow-history/walnutcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC WDB"
    ],
@@ -4962,11 +4962,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 7805
+   "bytes": 7452
   },
   "wbfeather": {
    "url": "flow-history/wbfeather.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC WFR"
    ],
@@ -4987,11 +4987,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 8295
+   "bytes": 8296
   },
   "westcarson": {
    "url": "flow-history/westcarson.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10310000"
    ],
@@ -5012,11 +5012,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 14848
+   "bytes": 14806
   },
   "westwalker": {
    "url": "flow-history/westwalker.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10296000",
     "USGS 10296500"
@@ -5048,11 +5048,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31477
+   "bytes": 31476
   },
   "wfmojave": {
    "url": "flow-history/wfmojave.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10260950"
    ],
@@ -5073,11 +5073,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 16081
+   "bytes": 16096
   },
   "white": {
    "url": "flow-history/white.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 11199500"
    ],
@@ -5098,11 +5098,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 15806
+   "bytes": 15809
   },
   "whitewater": {
    "url": "flow-history/whitewater.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "USGS 10259540",
     "USGS 10259300"
@@ -5134,11 +5134,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 31016
+   "bytes": 31015
   },
   "wildcatcreek": {
    "url": "flow-history/wildcatcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC VBR"
    ],
@@ -5159,11 +5159,11 @@
      "dataApiUrl": "https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet"
     }
    ],
-   "bytes": 6812
+   "bytes": 6833
   },
   "yuba": {
    "url": "flow-history/yuba.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [
     "CDEC YPB",
     "USGS 11421000"
@@ -5195,11 +5195,11 @@
      "dataApiUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/"
     }
    ],
-   "bytes": 24748
+   "bytes": 24764
   },
   "independencecreek": {
    "url": "flow-history/independencecreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [],
    "has7day": false,
    "has30day": false,
@@ -5210,7 +5210,7 @@
   },
   "goldentroutcreek": {
    "url": "flow-history/goldentroutcreek.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [],
    "has7day": false,
    "has30day": false,
@@ -5221,7 +5221,7 @@
   },
   "littlekern": {
    "url": "flow-history/littlekern.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [],
    "has7day": false,
    "has30day": false,
@@ -5232,7 +5232,7 @@
   },
   "elk": {
    "url": "flow-history/elk.json",
-   "updatedAt": "2026-12-31T20:56:23-08:00",
+   "updatedAt": "2027-01-01T05:57:19-08:00",
    "series": [],
    "has7day": false,
    "has30day": false,
