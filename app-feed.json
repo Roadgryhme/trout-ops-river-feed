@@ -4183,9 +4183,9 @@
       },
       "conditions": {
         "flow": {
-          "value": 650.0,
+          "value": 750.0,
           "unit": "cfs",
-          "observedAt": "2027-01-01T09:30:00-08:00",
+          "observedAt": "2027-01-01T10:30:00-08:00",
           "gaugeRef": "CMN",
           "kind": "scheduled_release",
           "status": "ok",
